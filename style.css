@@ -1,0 +1,20 @@
+body {
+    background-color: #121212;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 50px;
+}
+
+#lyrics-container p {
+    font-size: 24px;
+    opacity: 0.3; /* Las frases apagadas por defecto */
+    transition: all 0.3s ease;
+}
+
+/* Esta clase se activará cuando la canción llegue al tiempo marcado */
+#lyrics-container p.active {
+    opacity: 1;
+    color: #1DB954; /* Color verde tipo Spotify */
+    transform: scale(1.2);
+}
